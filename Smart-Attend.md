@@ -44,20 +44,22 @@ We got motivated by observing below some of the concerns faced by students and i
 # DEPLOYMENT PLAN 
 
 **Iteration 1:** 
-• Web Interface Development – Phase 1 
-• Design the system architecture, DB architecture 
-• Ends with a follow up meeting with Professor to show the progress and get feedback. 
+* • Web Interface Development – Phase 1 
+* • Design the system architecture, DB architecture 
+* • Ends with a follow up meeting with Professor to show the progress and get feedback. 
 
-**Iteration 2: **
-• Web Interface Development – Phase 2. 
-• Deploy product into Azure with complete testing. 
-• A follow up meeting with Professor to show the progress and get feedback. Iteration 3: 
-• Bug fixes. 
-• A follow up meeting with Professor to show the progress and get feedback.  
+**Iteration 2:**
+* • Web Interface Development – Phase 2. 
+* • Deploy product into Azure with complete testing. 
+* • A follow up meeting with Professor to show the progress and get feedback. 
 
-**Final iteration: **
-• Final release with integrations and bug fixes. 
-• Final project presentation and document the project details.     
+**Iteration 3:** 
+* • Bug fixes. 
+* • A follow up meeting with Professor to show the progress and get feedback.  
+
+**Final iteration:**
+* • Final release with integrations and bug fixes. 
+* • Final project presentation and document the project details.     
 
 # EXPECTED PROJECT OUTCOME 
 
