@@ -5,7 +5,7 @@
 **Answer:** It not user friendly, as instructor will get interrupted each time when student comes into class as students can also come later the class start. Moreover, if many instructors are using our application all the instructor should have their own device to scan so it not cost-effective solution.
 4.	 We are generating new unique QR code for each scan so that Student cannot generate QR code any other means and scan the attendance from any location. 
 * **Question:** Do Instructor always need to generate QR code manually for each student. 
-**Answer:** No, Instructor has to generate QR code only once the starting of class later our system will generate new code for each scan.
+ **Answer:** No, Instructor has to generate QR code only once the starting of class later our system will generate new code for each scan.
 5.	**Question:** Why are we generating new code for each scan we can send location details to server to identified whether student is scanning from outside or in class.
 **Answer:** What is student get the QR code details and generated QR code using some online application and scan the same from outside the scan (next to door in the same building). So having location details cannot stop student cheating.
 6.	**Question:** What if student scan from his account and logout and login with his friends account and scan
