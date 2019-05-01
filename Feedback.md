@@ -18,37 +18,46 @@
 * System Architecture
 
 # Feedback received on Canvas
-**Question:** Are you also taking measures like the time limit for the activations of barcode? example - the bar code being active only for the particular class so that late attendance for the class can be avoided.
+1. **Question:** Are you also taking measures like the time limit for the activations of barcode? example - the bar code being active only for the particular class so that late attendance for the class can be avoided.
 **Answer:** Thank you Samhitha for your feedback .We haven’t  planned for late attendance But definetly it’s a good feature to incorporate we will plan this in future once we are done with the initial version.
 
-**Question:** let's assume that the last student in the class scanned the barcode, after that a new barcode will be generated and he sends that barcode to his friend who is absent since the second student is not in the class and he has access to the barcode. How are you going to handle that in your app?
+2. **Question:** let's assume that the last student in the class scanned the barcode, after that a new barcode will be generated and he sends that barcode to his friend who is absent since the second student is not in the class and he has access to the barcode. How are you going to handle that in your app?
 **Answer:** Thats a deep observation. Yes, we have listed the scenario of last student sending the barcode to his friend. To be frank we don’t have exact solution to the problem.
 However, the solution that we thought of was to send the location from the student device and match it with professor device distance. But, on the otherside no one would like to be tracked.
 
-**Question:** _Stats that to be provided for Instructor:_
+3. **Question:** _Stats that to be provided for Instructor:_
 1) providing number of students attended the class. ( which was already mentioned in the PPT)
-2) providing each student's percentage of attendance in sorted order for particular course.
+2) providing each student's percentage of attendance in sorted order for particular course. 
 _Stats for the student:_
 1) providing the percentage of attendance for each course.
 2) Average late arrival time for the class. 
 **Answer:** Yeah, we will add the internal architecture of the system in a detailed way in the presentation.
 The statistics part that you are talking about, we will definitely consider that. We have them in bucket list too. Good suggestions though.
 
-**Question:** You are working on great project. But I feel like there are some complications in this like
+4. **Question:** You are working on great project. But I feel like there are some complications in this like
 1. We can see many late comers to the class which will interrupt the class.
 2. If we have any network issue it wastes the class time.
 **Answer:**The network issue might not to be considered here as UMKC has free internet service across the campus with which the app will be able to send the necessary details.
 But, the late comers issue is still persists. We don’t have any plan to track the time the student sits in the class for now. We will add to this to the backlog and start considering this when users needed this.Overall, it is a crip but great observation.
 
-**Question:** The topic you guys have taken was really interesting and I want to know  whether you guys will be able to calculate the percentage of attendance per student like over a month or a semester? Will you be able to generate the bar code that can instantly allow us to know our percentage till date.
+5. **Question:** The topic you guys have taken was really interesting and I want to know  whether you guys will be able to calculate the percentage of attendance per student like over a month or a semester? Will you be able to generate the bar code that can instantly allow us to know our percentage till date.
 **Answer:** Yes the student can view the attendance records based on month, year and with few other categories in this dahsboard.There is no barcode based dashboard that we are thinking of now. You can just login to the application and see the reports.
 
-**Question:** your project eases the work of the professor. Could you please explain how is the bar code generated internally. Also, when is the attendance updated to the database like is it done immediately or after a while.
+6. **Question:** your project eases the work of the professor. Could you please explain how is the bar code generated internally. Also, when is the attendance updated to the database like is it done immediately or after a while.
 **Answer:** Barcode is generated using the random function. Yes, the attendance will be marked immediately to the student and professor device will update the barcode immediately.
 
+7. **Question:** I understand how critical is to build the robust application, so the genius students cannot find the loopholes. As we are passing through our student life, we are always interested to find the short path to succeed. Since its routine work for the Professor he/she cannot always enforce strictness to follow some rules based on the application. As of now I can think that, I can easily click an image of QR Code that is generated in the class sitting in the remote place shared by some our classmates or just by sharing my credential to my friend who is sitting in the class to proxy my presence. My simple suggestions to this challenges are as follows,
+Make your application robust by enforcing application runs only on authenticated devices. ( eg., by verifying the student phone number by pushing OTP and verifying the same in the application automatically )
+Instead of scanning using camera to verify the presence of the student, how about using Bluetooth or NFC or private hotspot by the professor to activate the class attendance.
+I tried my best effort to put ideas in this post, hope you people take it as challenge if it makes sense. All the very best ! and eager to see more elements are added to application to make it more robust.
+
+**Answer:** This is one of the best suggestions we had. Thanks for your time and suggestion.
+We are not aware of the technological stack that you are talking about we will definitely consider that and try to see if that can be embedded to your project. 
+The OTP based authentication is something that we thought of. But, we wanted to keep this app independent of the mobile number. This authentication will be an add on to the security. We will surely consider that once we go live and users start using it.
+ 
 
 # Feedback received on April 23rd
 1. Able to take attendance multiple times which displays duplicate dates in the student report.
-2. Better to have loading symbol if there is delay in response.
+2. Obviously the multiple check-in bug can be fixed by checking if the student already signed into that class that day before marking them as attending the class a second time.There should be a loading symbol when the app is logging in as well. You can probably just put "please wait..." below the input fields when you press login. It just looks better if it's obvious the app is logging in.
 3. Requested for change password option.
 4. Can it be integrated with Canvas. 
