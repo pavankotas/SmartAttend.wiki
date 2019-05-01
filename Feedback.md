@@ -17,3 +17,8 @@
 * Brief about all the technologies used and also  explored and why we chosen the specific.
 * System Architecture
 
+# Feedback received on April 23rd
+1. Able to take attendance multiple times which displays duplicate dates in the student report.
+2. Better to have loading symbol if there is delay in response.
+3. Requested for change password option.
+4. Can it be integrated with Canvas. 
