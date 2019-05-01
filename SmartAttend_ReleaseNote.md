@@ -33,3 +33,7 @@
 **For Students:**
 1. Enhanced Attendance Report
 2. Student Profile
+
+**Others**
+1. Place the app in play store
+2. Place the app in apple store
