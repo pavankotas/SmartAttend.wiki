@@ -12,19 +12,24 @@
 2. Take attendance
 
 ***
-
-### Features yet to implement(In this semester):
+# ReleaseV1.1 - on 04-30-2019
 
 **For Instructor:**
 1. Detailed Dashboard
 2. Student wise report
+
+**For Students:**
+1. Attendance Report
+
+### Features yet to implement(In this semester):
+
+**For Instructor:**
+
+1. Detailed Dashboard-Enhancements
+2. Student wise report-Enhancements
 3. Instructor profile
 4. Upload student rosters
 
 **For Students:**
-1. Attendance Report
+1. Enhanced Attendance Report
 2. Student Profile
-
-
-### Planned for future release
-
