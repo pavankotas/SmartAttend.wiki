@@ -21,6 +21,9 @@
 **For Students:**
 1. Attendance Report
 
+**Others:**
+1. Implementing loading functionality.
+
 ### Features yet to implement(In this semester):
 
 **For Instructor:**
