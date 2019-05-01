@@ -1,8 +1,8 @@
 # Feedback received on April 2nd
 1.	What if user have no phone to scan
 2.	Security challenges as we are getting user mobile config file.
-3.	### Question: Why can’t Student come with QR code and instructor can scan students QR code. 
-### Answer: It not user friendly, as instructor will get interrupted each time when student comes into class as students can also come later the class start. Moreover, if many instructors are using our application all the instructor should have their own device to scan so it not cost-effective solution.
+3.	**Question:** Why can’t Student come with QR code and instructor can scan students QR code. 
+**Answer:** It not user friendly, as instructor will get interrupted each time when student comes into class as students can also come later the class start. Moreover, if many instructors are using our application all the instructor should have their own device to scan so it not cost-effective solution.
 4.	 We are generating new unique QR code for each scan so that Student cannot generate QR code any other means and scan the attendance from any location. 
 a.	### Question: Do Instructor always need to generate QR code manually for each student. 
         ### Answer: No, Instructor has to generate QR code only once the starting of class later our system will generate new code for each scan.
