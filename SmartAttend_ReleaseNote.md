@@ -25,7 +25,7 @@
 1. Implemented loading functionality.
 2. Place the app in play store
 
-### Features yet to implement(In this semester):
+### Features yet to implement:
 
 **For Instructor:**
 
@@ -40,3 +40,9 @@
 
 **Others**
 1. Place the app in apple store
+2. User should request instructor to add attendance if they user is unable to take the attendance. Ex: if student don’t have phone
+3. Late Attendance tracker
+4. Securable application.
+5. Course wise attendance.
+6. Build Statistics
+7. Make Robust
