@@ -22,7 +22,8 @@
 1. Attendance Report
 
 **Others:**
-1. Implementing loading functionality.
+1. Implemented loading functionality.
+2. Place the app in play store
 
 ### Features yet to implement(In this semester):
 
@@ -38,5 +39,4 @@
 2. Student Profile
 
 **Others**
-1. Place the app in play store
-2. Place the app in apple store
+1. Place the app in apple store
